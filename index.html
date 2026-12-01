@@ -216,7 +216,7 @@ ol+.note,ul+.note,.two-col+.note,table+.note{margin-top:16px}   /* 목록 바로
 .nda{border:1.5px solid var(--deep);padding:12px 14px;align-self:start} .nda mark{font-size:13px;font-weight:800;color:var(--deep)}
 .nda p{margin-top:4px;font-size:14px;font-weight:700;line-height:1.5}
 footer{padding:28px 0 48px;font-size:13px;color:var(--muted)} footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-footer img{height:22px;width:auto}
+footer img{height:22px;width:auto} .end{height:36px}
 /* phone */
 @media (max-width:720px){
   .wrap{padding:0 18px}
@@ -452,7 +452,7 @@ footer img{height:22px;width:auto}
 </main>
 <a class="side prev" href="#" aria-label="이전 쪽"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span class="tip"></span></a>
 <a class="side next" href="#" aria-label="다음 쪽"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg><span class="tip"></span></a>
-<footer><div class="wrap"><img src="assets/logo.png" alt="이도기술경영연구소"></div></footer>
+<div class="end"></div>   <!-- 맨 아래 로고 줄은 2026-12-01 사용자 요청으로 뺌 -->
 <script>
 function fit(){document.querySelectorAll('.sheet.on .sample, html:not(.paged) .sample').forEach(function(b){var i=b.firstElementChild,w=b.clientWidth,s=w/714,h=+b.dataset.h;if(!w)return;i.style.transform='scale('+s+')';b.style.height=Math.ceil(h*s)+'px';});}
 var sheets=[].slice.call(document.querySelectorAll('.sheet')),chips=[].slice.call(document.querySelectorAll('.pages a'));
