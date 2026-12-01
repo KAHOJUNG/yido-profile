@@ -111,6 +111,8 @@ h3 span{font-size:13px;color:var(--brand)}
 .flow4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .flow4 li{display:flex;flex-direction:column;gap:2px;border-top:2px solid var(--deep);padding-top:8px} .flow4 li:last-child{border-top-color:var(--ci)}
 .flow4 b{font-size:15px;color:var(--deep)} .flow4 em{font-style:normal;font-size:13.5px;font-weight:700;color:var(--brand)} .flow4 span{font-size:13px;color:var(--muted)}
+/* 회사 소개: 믿고 맡길 수 있는 이유 삭제(2026-12-01) → 간격 넓히고 안내 문구는 쪽 아래로 */
+.intro .block{margin-top:64px} .intro>.src{margin-top:auto}
 /* 쪽 높이를 다른 쪽(1546px)과 맞춤 */
 .people .block,.appendix .block{margin-top:24px} .people .kv li{padding:1px 0} .appendix .ov th,.appendix .ov td,.appendix .biz th,.appendix .biz td{padding:6px 0}
 /* appendix */
@@ -130,7 +132,7 @@ h3 span{font-size:13px;color:var(--brand)}
 .stages li>span:last-child,.steps li>span:not(.k){font-size:14px;color:var(--ink);line-height:1.5}
 .steps em{font-style:normal;font-size:13px;font-weight:700;color:var(--brand-d);line-height:1.45}
 .index{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;border-bottom:1px solid var(--rule)}
-.idx{display:grid;grid-template-columns:36px minmax(0,1fr) 14px;gap:6px;padding:13px 0;border-top:1px solid var(--rule);text-decoration:none;color:inherit}
+.idx{display:grid;grid-template-columns:36px minmax(0,1fr) 14px;gap:6px;padding:24px 0;border-top:1px solid var(--rule);text-decoration:none;color:inherit}
 .idx .n{font-size:21px;font-weight:800;line-height:1.1;color:var(--ci);letter-spacing:-.04em}
 .idx .t{display:flex;flex-direction:column;gap:2px}
 .idx b{font-size:15px;color:var(--deep);letter-spacing:-.02em}
@@ -211,6 +213,7 @@ footer img{height:22px;width:auto}
   .stages,.steps,.steps.n4,.steps.n2,.start{grid-template-columns:1fr 1fr;row-gap:20px}
   .stages{grid-template-columns:1fr}
   .index,.prep,.faq,.faq.two,.trust{grid-template-columns:1fr}
+  .intro .block{margin-top:34px} .intro .idx{padding:14px 0}
   .faq{gap:16px}
   .psr .head{display:none}
   .psr .row{grid-template-columns:1fr;gap:6px;padding:14px 0}
@@ -271,13 +274,7 @@ footer img{height:22px;width:auto}
   <div class="block" id="services"><h3><span>02</span>고민별 안내</h3>
     <p class="note">이런 고민이라면 이 서비스로 · 누르면 해당 서비스 안내로 이동합니다</p>
     <nav class="index"><a class="idx" href="#s01"><span class="n">01</span><span class="t"><b>특허 분석 · IP-R&amp;D 기획</b><span class="q">“특허가 없거나 다음 개발 아이템이 막막하다”</span><mark>→ R&amp;D 요소 · 아이디어</mark></span><span class="go">›</span></a><a class="idx" href="#s02"><span class="n">02</span><span class="t"><b>기술문제 해결 · 신제품 기획</b><span class="q">“막힌 기술 문제나 신제품 기획이 고민이다”</span><mark>→ 해법 · 신제품 개념</mark></span><span class="go">›</span></a><a class="idx" href="#s03"><span class="n">03</span><span class="t"><b>R&amp;D · 비R&amp;D 사업계획서</b><span class="q">“정부 지원사업에서 근소한 차이로 떨어진다”</span><mark>→ 차별성 부각</mark></span><span class="go">›</span></a><a class="idx" href="#s04"><span class="n">04</span><span class="t"><b>특허 권리화 · 분쟁 예방</b><span class="q">“경쟁사 모방과 특허 침해 분쟁이 걱정된다”</span><mark>→ 모방 방어</mark></span><span class="go">›</span></a><a class="idx" href="#s05"><span class="n">05</span><span class="t"><b>기술이전 · 특허 거래</b><span class="q">“필요한 기술을 직접 개발할 여력이 없다”</span><mark>→ 기술 도입 · 활용</mark></span><span class="go">›</span></a><a class="idx" href="#s06"><span class="n">06</span><span class="t"><b>사업화 전략 수립</b><span class="q">“기술은 있는데 무엇부터 팔지 모르겠다”</span><mark>→ 먼저 팔 사업모델</mark></span><span class="go">›</span></a><a class="idx" href="#s07"><span class="n">07</span><span class="t"><b>우수특허기반 혁신제품 지정</b><span class="q">“공공 입찰에서 늘 가격으로 밀린다”</span><mark>→ 수의계약 자격</mark></span><span class="go">›</span></a><a class="idx" href="#s08"><span class="n">08</span><span class="t"><b>벤처 · 이노비즈 인증 준비</b><span class="q">“벤처 인증에 쓸 특허가 맞는지 모르겠다”</span><mark>→ 특허 점검 · 보강</mark></span><span class="go">›</span></a><a class="idx" href="#s09"><span class="n">09</span><span class="t"><b>IP 금융 · 보증 · 담보 연계</b><span class="q">“부동산 담보가 없어 은행 대출이 막혔다”</span><mark>→ 특허로 자금 경로</mark></span><span class="go">›</span></a><a class="idx" href="#s10"><span class="n">10</span><span class="t"><b>투자 유치 준비</b><span class="q">“투자자의 기술 진입장벽 질문에 막힌다”</span><mark>→ 실사 대비</mark></span><span class="go">›</span></a></nav></div>
-  <div class="block"><h3><span>03</span>믿고 맡길 수 있는 이유</h3>
-    <div class="trust">
-      <div><p class="k">공공 사업 수행기관</p><ul><li>전문연구사업자 (과기정통부)</li><li>지식재산센터(RIPC) 수행기관</li><li>한국특허전략개발원 수행기관</li></ul></div>
-      <div><p class="k">전문 인력</p><ul><li>공학박사 · 고문 변리사</li><li>기술거래사 2 · 창업지도사 2</li><li>TRIZ 전문가 · ISO 심사원</li></ul></div>
-      <div><p class="k">수행 실적</p><ul class="nums"><li><span>특허맵 · IP 전략</span><b>32건</b></li><li><span>기술사업화 지원</span><b>11건</b></li><li><span>R&amp;D 기획 · 인증</span><b>20건+</b></li></ul></div>
-    </div>
-    <p class="note">실적은 구성원 수행 기준 · 특허 전략 최근 3년, 기술사업화 최근 5년</p></div>
+  <p class="src">다음 장은 전문 인력, 이어서 서비스별 문제 → 해결 → 결과와 받는 결과물 예시를 소개합니다.</p>
   <p class="pageno">2 / 15쪽</p>
 </section>
 
