@@ -82,7 +82,8 @@ h2{margin-top:10px;font-size:clamp(22px,4.8vw,30px);font-weight:800;line-height:
 h3{display:flex;gap:10px;align-items:baseline;font-size:15px;font-weight:800;color:var(--deep);margin-bottom:12px}
 h3 span{font-size:13px;color:var(--brand)}
 .note{font-size:13px;color:var(--muted);margin-top:8px}
-.block>.note:first-of-type{margin-top:-4px;margin-bottom:6px}
+ol+.note,ul+.note,.two-col+.note,table+.note{margin-top:16px}   /* 목록 바로 아래 안내 문구 간격(2026-12-01) */
+.block>h3+.note{margin-top:-4px;margin-bottom:6px}
 .small{font-size:12px;color:var(--muted)}
 /* 챕터 6 시안 2: 쪽 머리 연하늘 띠 */
 .band,.cv-band{position:relative;overflow:hidden;background:#EAF1FA;margin:0 -44px;padding:0 44px 26px}
