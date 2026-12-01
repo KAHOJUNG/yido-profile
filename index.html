@@ -25,10 +25,16 @@ mark{background:linear-gradient(transparent 60%,rgba(255,192,0,.55) 60%);color:i
 .wrap{max-width:900px;margin:0 auto;padding:0 24px}
 .top{position:sticky;top:0;z-index:10;background:rgba(236,238,242,.95);backdrop-filter:blur(6px);border-bottom:2px solid var(--deep)}
 .top .wrap:first-child{display:flex;align-items:center;justify-content:space-between;gap:12px;height:54px}
-.pages{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none} .pages::-webkit-scrollbar{display:none}
-.pages a{flex:none;display:flex;gap:5px;align-items:baseline;padding:6px 11px;border-radius:999px;border:1px solid #D5DAE3;background:#FFFFFF;text-decoration:none;color:var(--deep);font-size:13px;white-space:nowrap}
-.pages a b{font-weight:800;color:var(--brand)} .pages a span{font-weight:600}
+.wrap.wide{max-width:1240px}
+.top .pages{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:5px;padding:0 0 10px}
+.pages a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:44px;padding:4px 2px;border-radius:10px;border:1px solid #D5DAE3;background:#FFFFFF;text-decoration:none;color:var(--deep);white-space:nowrap;overflow:hidden}
+.pages a b{font-size:11.5px;font-weight:800;line-height:1.2;color:var(--brand)} .pages a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;font-weight:700;line-height:1.3}
+.pages a.nb b{display:none}
+.pages a:hover{border-color:var(--brand)}
 .pages a.on{background:var(--ci);border-color:var(--ci);color:#fff} .pages a.on b{color:#FFD45A}
+@media (max-width:1100px){.top .pages{gap:4px} .pages a span{font-size:11.5px}}
+@media (max-width:860px){.pages a span{display:none} .pages a.nb b{display:block} .pages a{min-height:34px} .pages a b{font-size:12px}}
+@media (max-width:520px){.top .pages{gap:2px} .pages a{min-height:30px;border-radius:7px;padding:3px 0} .pages a b{font-size:10.5px;letter-spacing:-.04em} .pages a.nb b{font-size:9px;letter-spacing:-.1em}}
 .paged .sheet{display:none} .paged .sheet.on{display:flex;animation:pg .25s ease-out}
 @keyframes pg{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .pageno{margin-top:auto;padding-top:22px;text-align:center;font-size:12.5px;font-weight:700;color:var(--muted)}
@@ -240,11 +246,11 @@ footer img{height:22px;width:auto}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap">
+<div class="top"><div class="wrap wide">
   <a href="#top" aria-label="맨 위로"><img src="assets/logo.png" alt="이도기술경영연구소"></a>
   <nav><a href="#contact">상담</a><a class="pdf" href="yido_service_guide.pdf" download="이도기술경영연구소_서비스소개서.pdf">PDF 내려받기</a></nav>
 </div>
-<div class="wrap"><nav class="pages" aria-label="쪽 이동"><a href="#top" data-p="top"><b>표지</b><span></span></a><a href="#about" data-p="about"><b>00</b><span>회사 소개</span></a><a href="#people" data-p="people"><b>00</b><span>전문 인력</span></a><a href="#s01" data-p="s01"><b>01</b><span>특허 분석</span></a><a href="#s02" data-p="s02"><b>02</b><span>기술문제 · 신제품</span></a><a href="#s03" data-p="s03"><b>03</b><span>사업계획서</span></a><a href="#s04" data-p="s04"><b>04</b><span>권리화 · 분쟁</span></a><a href="#s05" data-p="s05"><b>05</b><span>기술이전</span></a><a href="#s06" data-p="s06"><b>06</b><span>사업화 전략</span></a><a href="#s07" data-p="s07"><b>07</b><span>혁신제품</span></a><a href="#s08" data-p="s08"><b>08</b><span>벤처 · 이노비즈</span></a><a href="#s09" data-p="s09"><b>09</b><span>IP 금융</span></a><a href="#s10" data-p="s10"><b>10</b><span>투자 유치</span></a><a href="#contact" data-p="contact"><b>→</b><span>상담 안내</span></a><a href="#appendix" data-p="appendix"><b>부록</b><span>기관 개요 · 실적</span></a></nav></div></div>
+<div class="wrap wide"><nav class="pages" aria-label="쪽 이동"><a href="#top" data-p="top" class="nb" title="표지"><b>표지</b><span>표지</span></a><a href="#about" data-p="about" class="nb" title="회사 소개"><b>소개</b><span>회사 소개</span></a><a href="#people" data-p="people" class="nb" title="전문 인력"><b>인력</b><span>전문 인력</span></a><a href="#s01" data-p="s01" title="01 특허 분석"><b>01</b><span>특허 분석</span></a><a href="#s02" data-p="s02" title="02 기술문제 · 신제품"><b>02</b><span>신제품 기획</span></a><a href="#s03" data-p="s03" title="03 사업계획서"><b>03</b><span>사업계획서</span></a><a href="#s04" data-p="s04" title="04 권리화 · 분쟁"><b>04</b><span>권리화</span></a><a href="#s05" data-p="s05" title="05 기술이전"><b>05</b><span>기술이전</span></a><a href="#s06" data-p="s06" title="06 사업화 전략"><b>06</b><span>사업화 전략</span></a><a href="#s07" data-p="s07" title="07 혁신제품"><b>07</b><span>혁신제품</span></a><a href="#s08" data-p="s08" title="08 벤처 · 이노비즈"><b>08</b><span>벤처 인증</span></a><a href="#s09" data-p="s09" title="09 IP 금융"><b>09</b><span>IP 금융</span></a><a href="#s10" data-p="s10" title="10 투자 유치"><b>10</b><span>투자 유치</span></a><a href="#contact" data-p="contact" class="nb" title="상담 안내"><b>상담</b><span>상담 안내</span></a><a href="#appendix" data-p="appendix" class="nb" title="부록"><b>부록</b><span>부록</span></a></nav></div></div>
 <main class="wrap main">
 
 <header class="cover sheet" id="top" data-t="">
