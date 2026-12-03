@@ -494,6 +494,15 @@ function show(id,keep){
   document.title=(u.some(function(x){return x.dataset.t;})?name(u)+' · ':'')+'이도기술경영연구소 서비스 소개서';
 }
 window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
+/* 휴대폰 · 태블릿: 화면을 좌우로 밀어 앞뒤 쪽으로(2026-12-04). 가로로 스크롤되는 곳(위 쪽 탭 등)에서 시작한 밀기는 무시 */
+(function(){var sx=0,sy=0,st=0,ok=false;
+  function hscroll(el){for(;el&&el!==document.body;el=el.parentElement){var o=getComputedStyle(el).overflowX;if((o==='auto'||o==='scroll')&&el.scrollWidth>el.clientWidth+2)return true;}return false;}
+  document.addEventListener('touchstart',function(e){if(e.touches.length!==1){ok=false;return;}var t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();ok=!(e.target.closest&&e.target.closest('.top,input,textarea'))&&!hscroll(e.target);},{passive:true});
+  document.addEventListener('touchend',function(e){if(!ok)return;ok=false;var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+    if(Date.now()-st>700||Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.6)return;
+    var us=units(),k=0;us.forEach(function(u,i){if(u.indexOf(cur)>=0)k=i;});
+    if(dx<0&&k<us.length-1)location.hash=us[k+1][0].id;if(dx>0&&k>0)location.hash=us[k-1][0].id;},{passive:true});
+})();
 document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('input,textarea'))return;var us=units(),k=0;us.forEach(function(u,i){if(u.indexOf(cur)>=0)k=i;});
   if(e.key==='ArrowRight'&&k<us.length-1)location.hash=us[k+1][0].id;if(e.key==='ArrowLeft'&&k>0)location.hash=us[k-1][0].id;});
 window.addEventListener('resize',function(){zoom();fit();if(cur)show(cur.id,true);});window.addEventListener('load',function(){fit();if(cur)bands(units().filter(function(u){return u.indexOf(cur)>=0;})[0]);});
