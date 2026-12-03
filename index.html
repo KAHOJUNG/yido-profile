@@ -64,8 +64,10 @@ mark{background:linear-gradient(transparent 60%,rgba(255,192,0,.55) 60%);color:i
 .cover .eyebrow{letter-spacing:4px}
 .big{font-size:clamp(44px,11.5vw,104px);font-weight:800;line-height:1.05;letter-spacing:-.055em;color:var(--deep);margin-top:8px}
 .tag{margin-top:20px;font-size:clamp(20px,4.4vw,27px);font-weight:700;line-height:1.5;color:var(--deep);letter-spacing:-.02em}
-.chain{display:flex;gap:12px;align-items:center;margin-top:22px;font-size:15px;font-weight:800;color:var(--deep);flex-wrap:wrap}
-.chain .dash{width:30px;height:1.5px;background:var(--deep)}
+.chain{display:flex;gap:10px;align-items:center;margin-top:22px;font-size:15px;font-weight:800;color:var(--deep);flex-wrap:wrap}
+.chain span{display:inline-flex;align-items:center;height:34px;padding:0 16px;border:1.5px solid #C9D3E3;border-radius:17px;background:#fff;letter-spacing:-.02em;white-space:nowrap}
+.chain i{font-style:normal;font-size:16px;color:var(--brand)} .chain em{font-style:normal;display:inline-flex;align-items:center;gap:10px}
+@media (max-width:520px){ .chain{gap:6px} .chain em{gap:6px} .chain span{height:30px;padding:0 10px;font-size:13px} .chain i{font-size:14px} }
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;background:var(--ci);color:#fff;font-weight:800;font-size:15px;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--ci);border:1.5px solid var(--ci)}
@@ -291,7 +293,7 @@ footer img{height:22px;width:auto} .end{height:36px}
     <p class="eyebrow">특허 기반 기술사업화 컨설팅</p>
     <h1 class="big">서비스 소개서</h1>
     <p class="tag"><span class="l"><mark>특허로 시작해</mark></span><span class="l">판로 · 인증 · 자금까지 연결합니다</span></p>
-    <p class="chain"><span>특허 분석</span><span class="dash"></span><span>권리 확보</span><span class="dash"></span><span>사업화</span></p>
+    <p class="chain"><span>특허 분석·기획</span><em><i>→</i><span>권리 확보</span></em><em><i>→</i><span>사업화 전략</span></em></p>
     <div class="cta">
       <a class="btn" href="#contact">무료 사업화 진단 상담</a>
       <a class="btn ghost" href="yido_service_guide.pdf" download="이도기술경영연구소_서비스소개서.pdf">PDF로 내려받기</a>
